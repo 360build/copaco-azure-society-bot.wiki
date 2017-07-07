@@ -30,7 +30,7 @@ Voor meer informatie zie de Copaco website, www.copaco.com
 
 		Cool bedankt.
 
-Kane ik u nog ergens ander mee helpen.
+Kan ik u nog ergens ander mee helpen.
 
 		Nee denkt.
 
