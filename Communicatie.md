@@ -11,16 +11,16 @@ Markdown | Less | Pretty
 
 nummer|item|korte notes
 --- | --- | ---
-1	Informatie over Copaco	Als eerste test case zorgen we ervoor dat standaard informatie over Copaco beschikbaar is in de bot. Denk hierbij aan vragen over contacten bij Copaco en Azure. Informatie over de ChatBot enz.
-2	Informatie Over Azure	Als tweede worden vragen over Azure geïmplementeerd. Denk hierbij aan wat is Azure met als antwoord het Cloud platform van Microsoft. En waarom het een goede keuze is voor de business.
-3	Informatie over bestellen	Waar kunnen we Azure bestellen en hoe.
-4	Vragen over prijzen	Antwoorden met info over CSP en verschillende mogelijkheden om Azure te implementeren. 
-5	Informatie over migratie 	Alle informatie over migratie trajecten en mogelijkheden.
-6	Technische informatie	FAQ etc. 
-7	Trainingen en events	Antwoorden over trainingen en events
-8	Tips van de dag	Wat voor gave dingen kan je met Azure
-9	SBS	Hoe werkt het, wat is het. 
-10	Diepgaande Azure informatie. 	
+1|Informatie over Copaco|Als eerste test case zorgen we ervoor dat standaard informatie over Copaco beschikbaar is in de bot. Denk hierbij aan vragen over contacten bij Copaco en Azure. Informatie over de ChatBot enz.
+2|Informatie Over Azure|Als tweede worden vragen over Azure geïmplementeerd. Denk hierbij aan wat is Azure met als antwoord het Cloud platform van Microsoft. En waarom het een goede keuze is voor de business.
+3|Informatie over bestellen|Waar kunnen we Azure bestellen en hoe.
+4|Vragen over prijzen|Antwoorden met info over CSP en verschillende mogelijkheden om Azure te implementeren. 
+5|Informatie over migratie|Alle informatie over migratie trajecten en mogelijkheden.
+6|Technische informatie|FAQ etc. 
+7|Trainingen en events|Antwoorden over trainingen en events
+8|Tips van de dag|Wat voor gave dingen kan je met Azure
+9|SBS	Hoe werkt het, wat is het|
+10|Diepgaande Azure informatie| 	
 Tabel 1: Verschillende opties van gesprek flow ’s met volgorde van implementatie 
 
 Uitwerking Gesprek flow in
