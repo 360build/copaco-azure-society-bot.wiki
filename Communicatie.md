@@ -10,6 +10,7 @@ Markdown | Less | Pretty
 1 | 2 | 3
 
 nummer|item|korte notes
+--- | --- | ---
 1	Informatie over Copaco	Als eerste test case zorgen we ervoor dat standaard informatie over Copaco beschikbaar is in de bot. Denk hierbij aan vragen over contacten bij Copaco en Azure. Informatie over de ChatBot enz.
 2	Informatie Over Azure	Als tweede worden vragen over Azure geïmplementeerd. Denk hierbij aan wat is Azure met als antwoord het Cloud platform van Microsoft. En waarom het een goede keuze is voor de business.
 3	Informatie over bestellen	Waar kunnen we Azure bestellen en hoe.
