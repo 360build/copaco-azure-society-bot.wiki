@@ -25,23 +25,16 @@ Goede Middag mijn naam is CASbot. Ik ben de Chatbot van de Copaco Azure Society.
 
 		Hallo CASbot. Wat kan je mij vertellen wat Copaco is?
 
-Copaco is de grootste distributeur van IT Producten van Nederland. Bij ons kan je terecht voor producten zoals Microsoft Azure, Microsoft Surface Books, verschillende soort professional services en It producten van andere Merken.
+	Copaco is de grootste distributeur van IT Producten van Nederland. Bij ons kan je terecht voor producten zoals Microsoft Azure, Microsoft Surface Books, verschillende soort professional services en It producten van andere Merken.
 Voor meer informatie zie de Copaco website, www.copaco.com
 
 		Cool bedankt.
 
-Kan ik u nog ergens ander mee helpen.
+	Kan ik u nog ergens ander mee helpen.
 
 		Nee denkt.
 
-Ok. Bedankt voor uw interesse. Fijne dag nog.
-
-
-
-
-
-
-
+	Ok. Bedankt voor uw interesse. Fijne dag nog.
 
 Dit voorbeeld laat zien dat de gesprek flow op een natuurlijke manier verloopt. Met eenvoudige training van de bot kan de bot bedoelingen van de gebruiker herkennen. Dus we kunnen de bot op de volgende manier leren:
 
