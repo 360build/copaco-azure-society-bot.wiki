@@ -4,11 +4,6 @@ Bij deze de uitkomst van onze meeting/Design sessie. Tijdens deze sessie hebben 
 
 In de tabel hieronder zijn de onderwerpen te vinden op volgorde dat ze geïmplementeerd gaan worden.
 
-Markdown | Less | Pretty
---- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
-
 nr|item|korte notes
 --- | --- | ---
 1|Informatie over Copaco|Als eerste test case zorgen we ervoor dat standaard informatie over Copaco beschikbaar is in de bot. Denk hierbij aan vragen over contacten bij Copaco en Azure. Informatie over de ChatBot enz.
@@ -24,7 +19,7 @@ nr|item|korte notes
 	
 Tabel 1: Verschillende opties van gesprek flow ’s met volgorde van implementatie 
 
-Uitwerking Gesprek flow in
+## Uitwerking Gesprek flow in
 Hier een voorbeeld van hoe een gesprek flow kan gaan lopen. Dit is de eerste flow met informatie over Copaco. De bedoeling van de gebruiker is in dit geval informatie krijgen over Copaco en de Chatbot
 Goede Middag mijn naam is CASbot. Ik ben de Chatbot van de Copaco Azure Society. Ik ken helpen met al uw vragen over Copaco en Azure. Waarmee kan ik u helpen?
 
