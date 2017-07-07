@@ -26,7 +26,7 @@ Goede Middag mijn naam is CASbot. Ik ben de Chatbot van de Copaco Azure Society.
 		Hallo CASbot. Wat kan je mij vertellen wat Copaco is?
 
 	Copaco is de grootste distributeur van IT Producten van Nederland. Bij ons kan je terecht voor producten zoals Microsoft Azure, Microsoft Surface Books, verschillende soort professional services en It producten van andere Merken.
-Voor meer informatie zie de Copaco website, www.copaco.com
+	Voor meer informatie zie de Copaco website, www.copaco.com
 
 		Cool bedankt.
 
