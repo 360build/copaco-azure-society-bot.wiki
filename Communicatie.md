@@ -21,7 +21,8 @@ Tabel 1: Verschillende opties van gesprek flow ’s met volgorde van implementat
 
 ## Uitwerking Gesprek flow in
 Hier een voorbeeld van hoe een gesprek flow kan gaan lopen. Dit is de eerste flow met informatie over Copaco. De bedoeling van de gebruiker is in dit geval informatie krijgen over Copaco en de Chatbot
-Goede Middag mijn naam is CASbot. Ik ben de Chatbot van de Copaco Azure Society. Ik ken helpen met al uw vragen over Copaco en Azure. Waarmee kan ik u helpen?
+
+	Goede Middag mijn naam is CASbot. Ik ben de Chatbot van de Copaco Azure Society. Ik ken helpen met al uw vragen over Copaco en Azure. Waarmee kan ik u helpen?
 
 		Hallo CASbot. Wat kan je mij vertellen wat Copaco is?
 
