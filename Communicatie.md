@@ -56,3 +56,5 @@ Het doel is om minimaal 1 keer in de twee weken een update te doen van de bot me
 Naast de chat flow’s wil ik ook dingen gaan implementeren zoals app insight zodat we kunnen zien wat voor vragen er vaak gesteld worden en hoe we de bot kunnen aanpassen. 
 
 [[https://github.com/360build/copaco-azure-society-bot/blob/images/20170707_144712.jpg|alt=octocat]]
+
+[[https://github.com/360build/copaco-azure-society-bot/blob/images/20170707_150416.jpg|alt=octocat]]
