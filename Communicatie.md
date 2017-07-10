@@ -54,3 +54,5 @@ Ik ga iedere week een dag aan deze bot te besteden. Ik ga jullie tijden het deve
 Het doel is om minimaal 1 keer in de twee weken een update te doen van de bot met daarbij een demo en een eventuele design sessie. Ik heb een scrum bord gemaakt met verschillende user story’s. De eerste user story’s zijn wat meer uitgewerkt dan degene die meer naar onder staan. Deze zijn voor nu nog wat onduidelijker maar gedurende het proces steeds meer invulling krijgen.
 
 Naast de chat flow’s wil ik ook dingen gaan implementeren zoals app insight zodat we kunnen zien wat voor vragen er vaak gesteld worden en hoe we de bot kunnen aanpassen. 
+
+[[https://github.com/360build/copaco-azure-society-bot/blob/images/20170707_144712.jpg|alt=octocat]]
